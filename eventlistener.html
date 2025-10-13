@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button class="js-button">click me</button>
+
+  <script>
+    const element = document.querySelector('.js-button');
+     element.addEventListener('click',()=>{
+
+      if(element.classList.contains('js-button')){
+      element.classList.remove();
+      }else{
+        element.classList.add("hello");
+      }
+
+      console.log(element);
+    })
+
+  </script>
+</body>
+</html>
