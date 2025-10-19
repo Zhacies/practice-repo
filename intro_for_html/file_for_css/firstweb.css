@@ -1,0 +1,38 @@
+ .thirdline{
+        color: gray;
+    }
+    .color:hover{
+        color: green;
+    }
+    .addtocart{
+        background-color: yellow;
+        border-radius: 18px;
+        border: none;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-top:5px ;
+        padding-bottom: 5px;
+        cursor: pointer;
+        transition:background-color .20s;
+    }
+        .addtocart:hover{background-color: rgb(214, 214, 18); }
+    .buynow{
+        background-color: orange;
+        border-radius: 18px;
+        border: none;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-top:5px ;
+        padding-bottom: 5px;
+        cursor: pointer;
+        transition:background-color .20s;
+    }
+        .buynow:hover{background-color: rgb(230, 159, 28);}
+
+        .try{
+            font-family: Arial;
+            font-size: 20px;
+            font-weight: bold;
+            width: 520px;
+            line-height: 25px;
+        }

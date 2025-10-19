@@ -1,0 +1,93 @@
+
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   </head>
+   <body>
+
+    <p>hello </p>
+    <script>
+
+/*
+    console.log(removeEgg(['egg','apple','egg','egg','ham']));
+      function removeEgg(foods) {
+        const result = [];
+
+        for (let i = 0; i < foods.length; i++) {
+          // If the string is 'egg', use continue to skip it.
+          if (foods[i] === 'egg') {
+            continue;
+          }
+
+          // We don't need to have an else here because
+          // the only way to reach this code is if the 
+          // if-statement above is false.
+          result.push(foods[i]);
+        }
+        return result;
+      }
+
+
+     
+      function removeEgg(foods) {
+
+        const foodsCopy = foods.slice();
+        const reversedFoods = foodsCopy.reverse();
+
+        // Advanced technique:
+        // Since foods.slice() results in an array, we
+        // can also use .reverse() directly like this:
+        // foods.slice().reverse();
+        
+        // This technique is called "method chaining"
+        // because we use one method after another
+        // (like a chain of methods).
+        const result = [];
+        let eggsRemoved = 0;
+
+        for (let i = 0; i < reversedFoods.length; i++) {
+          if (reversedFoods[i] === 'egg' && eggsRemoved < 2) {
+            eggsRemoved++;
+            continue;
+          }
+
+          result.push(reversedFoods[i]);
+        }
+
+        return result.reverse();
+      }
+
+      const foods = ['egg', 'apple', 'egg', 'egg', 'ham'];
+      console.log(removeEgg(foods));
+      console.log(foods);
+  
+
+
+
+
+      const fruits = ['apple', 'da','hello','hey'];
+
+      console.log(fruits.slice(2,4));
+      */
+     
+
+      for( let i = 0; i<=20; i++ ){
+
+        if (i%3 === 0 && i%5 === 0 ){
+          console.log('fizzBuzz');
+        } else if (i%3 === 0){
+          console.log('fizz');
+        }else if (i%5 === 0){
+          console.log('buzz');
+        }else{   console.log(i);  }
+
+       
+      }
+
+    </script>
+    
+   </body>
+   </html>

@@ -1,0 +1,59 @@
+.header{
+  position: fixed;
+  background-color: white;
+  right: 0;
+  left:0;
+  top:0;
+
+}
+.flexbox{
+  display: flex;
+
+}
+.right-header,.middle-header{
+  flex:1;
+  display: flex;
+  align-items: center;
+}
+.left-header{
+  flex:20px;
+  background-color: rgb(239, 239, 239);
+  
+}
+.name-header{
+  font-family:  "Bebas Neue";
+  font-weight: bolder;
+  font-size: 24px;
+  margin-left: 13px;
+  margin-top:9px;
+  margin-bottom: 9px;
+  color: rgb(37, 62, 107);
+}
+
+.middle-header{
+  justify-content: space-evenly;
+}
+.middle-header, .home,.projects,.profile{
+  font-family: 'Gill Sans';
+  font-size: 17px;
+  color: rgb(37, 62, 107);
+  background-color: rgb(245, 245, 245);
+}
+
+.right-header{
+  padding-left: 40px;
+  background-color:rgb(250, 250, 250) ;
+}
+.search-input{
+  border-radius: 9px;
+  border: none;
+  outline: none;
+  height: 35px;
+  align-items: center;
+  box-shadow: 0px 0px 6px rgba(0,0,0,0.4);
+  padding-left: 10px;
+  max-width: 240px;
+  min-width: 10px;
+  flex:1;
+}
+

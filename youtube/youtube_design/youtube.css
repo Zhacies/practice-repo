@@ -1,0 +1,70 @@
+p{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.pfp{
+    width: 30px;
+    height:30px;
+    object-fit: cover;
+    object-position: middle;
+    border-radius: 15px;
+    margin-left: 10px;
+
+}
+.youtube{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap:16px;
+}
+.warrup{
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.4);
+}
+
+.img1{
+    display: 100%;
+    width: 300px;
+    height: 200px;
+    object-fit: contain;
+    object-position: bottom;
+    margin-bottom: 15px;
+    margin-top: 0px;
+
+
+    
+ }
+ .video{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+
+
+ }
+.title{
+font-family:Arial;
+font-weight: bold;
+font-size: 16px;
+margin-bottom: 7px;
+margin-left: 6px;
+}
+.author{
+    color: grey;
+font-family:Arial;
+font-size: 14px;
+margin-bottom: 10px;
+margin-left: 6px;
+
+
+}
+
+.views{
+    color: grey;
+  font-family:Arial;
+  font-size: 13px;
+  margin-bottom: 20px;
+  margin-left: 6px;
+  margin-top: 6px;
+}
+       
+   
+       
+

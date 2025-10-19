@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <title>array and loops</title>
+</head>
+<body>
+  <input placeholder="input me" class="click">
+  <button onclick="addMe()"> hello </button>
+  <p class="js-p"></p>
+  <script>
+    /*
+    const myArray = [10,20,30];
+    //to changed value of an array
+    myArray[1]=40;
+    console.log(myArray); // the outcome [10,40,30]
+
+     [1, 'hello', true, {name: 'bray'}, [1,2]] //special type of object
+     
+     console.log(myArray.length);
+
+     myArray.push(100); // add value at the end of value
+
+     myArray.splice(0,1); //remove a value
+
+ */
+
+     //how to use array:
+      let me = [];  
+      const hello = document.querySelector('.click');
+      const dito = document.querySelector('.js-p');
+      
+     function addMe(){
+        
+        let hi = Number(hello.value);
+        hi++;
+        me.push(hi);
+        dito.innerHTML = hi;
+        
+        console.log(me);
+        hello.value ='';
+     }
+
+  
+    
+     
+
+     
+  </script>
+  
+</body>
+</html>

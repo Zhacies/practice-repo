@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <title>Document</title>
+</head>
+<body>
+    <input type="text" class="price" placeholder="number">
+    <button class="input"  onclick="addUp()">submit</button>
+    <p class="changing"></p>
+
+   
+
+    <script >
+       let num = 0;
+       const changeElement = document.querySelector('.changing');
+
+      function addUp(){
+        const sums = document.querySelector('.price');
+        let values = Number(sums.value);
+        changeElement.innerHTML = values;
+        sums.value = '';
+
+
+      }
+
+
+
+    </script>
+</body>
+</html>
